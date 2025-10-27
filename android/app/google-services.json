@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "497493293067",
+    "project_id": "sdli-c2-act3",
+    "storage_bucket": "sdli-c2-act3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497493293067:android:ed78ac97ce37aa6c3f6f0e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1_c2_seguridad_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh2bkth2aiyq9wRm2x5o3rSYIIYR4qL-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497493293067:android:499632ce9eb07b1b3f6f0e",
+        "android_client_info": {
+          "package_name": "com.myfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh2bkth2aiyq9wRm2x5o3rSYIIYR4qL-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
